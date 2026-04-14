@@ -1,0 +1,31 @@
+<Solution>
+  <Folder Name="/Console_Applications/" />
+  <Folder Name="/Console_Applications/Claude/">
+    <Project Path="260316_02/260316_02.csproj" Id="19d31282-fa70-4b52-b2c2-0bf32e1f45bf" />
+    <Project Path="260316_03/260316_03.csproj" Id="d5777eab-d363-448a-9c44-bf4de1884389" />
+    <Project Path="260316_04/260316_04.csproj" Id="730ffbd4-67c5-4884-823c-0f7b1330d1f8" />
+    <Project Path="260316_1/260316_01.csproj" Id="53fdbb7e-eae3-47bf-bdcb-ca3f9dfb2299" />
+  </Folder>
+  <Folder Name="/Console_Applications/Unite_2/">
+    <Project Path="Qestion_8/Question_8.csproj" Id="1a8048f3-93ab-488f-ad01-194c27f62929" />
+    <Project Path="Queation_6/Question_6.csproj" Id="574a1250-666f-4337-8832-da362e06ecd1" />
+    <Project Path="Question_1/Question_1.csproj" Id="5d519827-207b-4e71-9765-bade0eaed0e8" />
+    <Project Path="Question_2/Question_2.csproj" Id="0b6d5db2-9c24-4c8f-b5ae-570011067de5" />
+    <Project Path="Question_3/Question_3.csproj" Id="33a09ed5-cca6-480a-9fec-f8c588b8160e" />
+    <Project Path="Question_4/Question_4.csproj" Id="b2e3de9a-26ef-4d68-ad0b-f9f3803d1c8f" />
+    <Project Path="Question_5/Question_5.csproj" Id="f8ddd6af-f5ef-4622-9ecc-17e80fd3188f" />
+    <Project Path="Question_7/Question_7.csproj" Id="ca3eb588-de9d-4d5a-bf7f-68ee99a1de1b" />
+    <Project Path="Question_9/Question_9.csproj" Id="c25edccc-267f-4b48-9a3e-9c599ccc540e" />
+  </Folder>
+  <Folder Name="/Console_Applications/Unite_3/">
+    <Project Path="Question_3.1/Question_3.1.csproj" Id="1164f31d-f694-4814-971c-9396a1e8535d" />
+  </Folder>
+  <Folder Name="/Console_Applications/Unite_3/Class_ornekleri/" />
+  <Folder Name="/Console_Applications/Unite_3/Class_ornekleri/Ders_1/">
+    <Project Path="BankaHesabi/BankaHesabi.csproj" Id="bd9a1c4c-3320-4796-b42c-4a28ff7276ac" />
+  </Folder>
+  <Folder Name="/Console_Applications/Unite_3/Question_3.2/">
+    <Project Path="Question_3.2/Question_3.2.csproj" Id="35884be2-7aca-48bf-85be-6882e1c77b90" />
+  </Folder>
+  <Folder Name="/Form_Applications/" />
+</Solution>

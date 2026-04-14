@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ibo_f\\Desktop\\Learning program\\C#\\C_Sharp_Egitim_Kampi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3787E2-015A-40E6-95EA-6262B711B8A5}|C_Sharp_Egitim_Kampi_002\\C_Sharp_Egitim_Kampi_002.csproj|c:\\users\\ibo_f\\desktop\\learning program\\c#\\c_sharp_egitim_kampi\\c_sharp_egitim_kampi_002\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3787E2-015A-40E6-95EA-6262B711B8A5}|C_Sharp_Egitim_Kampi_002\\C_Sharp_Egitim_Kampi_002.csproj|solutionrelative:c_sharp_egitim_kampi_002\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ibo_f\\Desktop\\Learning program\\C#\\C_Sharp_Egitim_Kampi\\C_Sharp_Egitim_Kampi_002\\Program.cs",
+              "RelativeDocumentMoniker": "C_Sharp_Egitim_Kampi_002\\Program.cs",
+              "ToolTip": "C:\\Users\\ibo_f\\Desktop\\Learning program\\C#\\C_Sharp_Egitim_Kampi\\C_Sharp_Egitim_Kampi_002\\Program.cs",
+              "RelativeToolTip": "C_Sharp_Egitim_Kampi_002\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T13:26:57.234Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

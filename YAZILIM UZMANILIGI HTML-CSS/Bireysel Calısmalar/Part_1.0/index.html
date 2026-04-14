@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!--<!DOCTYPE html> Bu bir HTML etiketi değil, bir deklarasyondur. Tarayıcıya dosyanın HTML5 standartlarında yazıldığını söyler. Yazmazsanız tarayıcı "Quirks Mode" denilen eski modda çalışır ve sayfanız hatalı görünebilir-->
+
+
+<html lang="tr"> <!--html hyper text markup language olarak açılan birişaretleme dilidir. -->
+<!--<html lang="tr"> Sayfanın ana dilini belirtir. Neden Önemli? Ekran okuyucular (görme engelliler için) bu bilgiye göre seslendirme yapar ve Google arama sonuçlarında dilinize göre öncelik verir.-->
+
+<head>
+	<!--<head> Bölümü (Perde Arkası) Bu bölümdeki hiçbir şey sayfada doğrudan görünmez. Sayfa hakkında bilgi verir:-->
+
+
+	<meta charset="UTF-8">
+	<!--<meta charset="UTF-8">: Türkçe karakterlerin (ş, ğ, ü, ı, ö, ç) doğru görünmesini sağlar. Eksikse bu harfler `` şeklinde görünür.-->
+
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!--<meta name="viewport" content="width=device-width, initial-scale=1.0">: Sayfanın telefonlarda düzgün görünmesi (responsive) için şarttır.-->
+
+
+	<title>Benim İlk Sayfam</title>
+	<!--<title>: Sekme çubuğunda yazan metindir. SEO için en kritik etikettir.-->
+
+	<base href="https://www.ornek.com/">
+	<!--<base href="https://www.ornek.com/">: Sayfadaki tüm göreli URL'lerin (resimler, linkler) bu temel URL'ye göre çözülmesini sağlar. Örneğin, <img src="resim.jpg"> etiketi bu sayede https://www.ornek.com/resim.jpg olarak yorumlanır.-->
+
+</head>
+
+<body>
+	<!--<body> Bölümü (Sahne)Logolar, metinler, resimler ve formlar... Kullanıcının etkileşime girdiği her şey bu iki etiket arasındadır.-->
+	<img src="" alt="">
+	<!--<img src="" alt="">: Resim eklemek için kullanılır. src: resmin URL'si, alt: resim yüklenemezse gösterilecek metin (SEO ve erişilebilirlik için önemlidir).-->
+
+	<h1>Merhaba Dünya!</h1>
+	<h2>İlk Alt Başlık</h2>
+	<h3>İlk Üst Başlık</h3>
+	<h4>İlk Düzey Başlık</h4>
+	<h5>İlk Beşinci Düzey Başlık</h5>
+	<h6>İlk Altıncı Düzey Başlık</h6>
+
+	<!--(Headings: h1 - h6) HTML'de 6 seviye başlık vardır. Bunlar sadece metni büyütmek için değil, sayfanın hiyerarşisini belirlemek içindir. <h1>: Sayfanın ana başlığıdır. Her sayfada yalnızca bir adet bulunmalıdır (SEO için kritik). <h2> - <h6>: Alt başlıklar. Bir kitabın bölümleri ve alt başlıkları gibi düşünmelisin.	-->
+
+	<p>
+		<!-- <p> (Paragraph): Metin bloklarını oluşturur. Her <p> etiketi otomatik olarak alt ve üstten boşluk bırakır.-->
+
+
+		Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur illum dolorem, numquam tempore itaque
+		earum.<br>
+
+		<!-- <br> (Break): Kapanış etiketi yoktur. Metni alt satıra indirir ama yeni bir paragraf başlatmaz.-->
+
+
+		Deleniti doloribus unde odio quia, ipsam reprehenderit soluta, corporis dolor aut qui modi laudantium?
+		Ut!
+	</p>
+	<hr>
+
+	<!--<hr> (Horizontal Rule): Sayfaya yatay bir çizgi çeker. Konu değişikliğini belirtmek için kullanılır.-->
+
+
+	<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur illum dolorem, numquam tempore itaque
+		earum.<br>Deleniti doloribus unde odio quia, ipsam reprehenderit soluta, corporis dolor aut qui modi laudantium?
+		Ut!</p>
+	<hr>
+
+
+	<p>Lorem
+		<mark>ipsum, dolor sit amet consectetur adipisicing</mark>
+		<!--<mark>: Metnin üzerini fosforlu kalemle çizilmiş gibi sarı yapar.-->
+
+		elit. <strong>Pariatur illum dolorem, numquam
+			tempore itaque</strong>
+		<!-- <strong>: Metni kalın yapar ve tarayıcıya "bu içerik çok önemli" der.-->
+
+
+		<em>earum.<br>Deleniti doloribus unde odio quia, ipsam reprehenderit soluta,</em>
+		<!--<em> (Emphasis): Metni italik yapar ve vurgu ekler.-->
+		corporis dolor
+		<small> aut qui modi laudantium?</small>
+		<!--<small>: Yasal uyarılar veya telif hakkı gibi daha az önemli, küçük metinler için kullanılır.-->
+		Ut!
+
+	</p>
+	<p>
+		HTML kodunda bazı karakterler rezerve edilmiştir. Örneğin < işaretini direkt yazarsan tarayıcı bunu bir etiket
+			başlangıcı sanabilir. Bunları "kod" ile yazmalısın: Küçüktür (<): &lt; Büyüktür (>): &gt;
+
+			Ampersand (&): &amp;
+
+			Boşluk bırakmak: &nbsp;
+
+	</p>
+
+	<hr>
+
+</body>
+
+</html>

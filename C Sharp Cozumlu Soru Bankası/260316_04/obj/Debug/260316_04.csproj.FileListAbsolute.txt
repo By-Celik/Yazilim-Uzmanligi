@@ -1,0 +1,7 @@
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\260316_04\bin\Debug\260316_04.exe.config
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\260316_04\bin\Debug\260316_04.exe
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\260316_04\bin\Debug\260316_04.pdb
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\260316_04\obj\Debug\260316_04.csproj.AssemblyReference.cache
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\260316_04\obj\Debug\260316_04.csproj.CoreCompileInputs.cache
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\260316_04\obj\Debug\260316_04.exe
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\260316_04\obj\Debug\260316_04.pdb

@@ -1,0 +1,7 @@
+C:\Users\ibo_f\Desktop\Learning program\C#\C_Sharp_Egitim_Kampi\C_Sharp_Egitim_Kampi_001\obj\Debug\C_Sharp_Egitim_Kampi_001.csproj.AssemblyReference.cache
+C:\Users\ibo_f\Desktop\Learning program\C#\C_Sharp_Egitim_Kampi\C_Sharp_Egitim_Kampi_001\obj\Debug\C_Sharp_Egitim_Kampi_001.csproj.CoreCompileInputs.cache
+C:\Users\ibo_f\Desktop\Learning program\C#\C_Sharp_Egitim_Kampi\C_Sharp_Egitim_Kampi_001\bin\Debug\C_Sharp_Egitim_Kampi_001.exe.config
+C:\Users\ibo_f\Desktop\Learning program\C#\C_Sharp_Egitim_Kampi\C_Sharp_Egitim_Kampi_001\bin\Debug\C_Sharp_Egitim_Kampi_001.exe
+C:\Users\ibo_f\Desktop\Learning program\C#\C_Sharp_Egitim_Kampi\C_Sharp_Egitim_Kampi_001\bin\Debug\C_Sharp_Egitim_Kampi_001.pdb
+C:\Users\ibo_f\Desktop\Learning program\C#\C_Sharp_Egitim_Kampi\C_Sharp_Egitim_Kampi_001\obj\Debug\C_Sharp_Egitim_Kampi_001.exe
+C:\Users\ibo_f\Desktop\Learning program\C#\C_Sharp_Egitim_Kampi\C_Sharp_Egitim_Kampi_001\obj\Debug\C_Sharp_Egitim_Kampi_001.pdb

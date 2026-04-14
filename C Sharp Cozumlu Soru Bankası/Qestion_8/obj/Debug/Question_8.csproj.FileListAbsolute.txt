@@ -1,0 +1,7 @@
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\Qestion_8\bin\Debug\Qestion_8.exe.config
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\Qestion_8\bin\Debug\Qestion_8.exe
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\Qestion_8\bin\Debug\Qestion_8.pdb
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\Qestion_8\obj\Debug\Question_8.csproj.AssemblyReference.cache
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\Qestion_8\obj\Debug\Question_8.csproj.CoreCompileInputs.cache
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\Qestion_8\obj\Debug\Qestion_8.exe
+C:\Users\ibo_f\Desktop\Learning program\C#\C Sharp Cozumlu Soru Bankası\Qestion_8\obj\Debug\Qestion_8.pdb
